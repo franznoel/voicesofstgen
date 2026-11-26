@@ -372,7 +372,7 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Communion",
         "title": "Many and One",
         "composer": "",
-        "videoId": ""
+        "videoId": "vOz0F8wijII"
       },
       {
         "role": "Recessional",
@@ -1254,7 +1254,7 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Offertory",
         "title": "Shepherd Me, O God",
         "composer": "Haugen",
-        "videoId": ""
+        "videoId": "jruM_bSvJSg"
       },
       {
         "role": "Communion",
@@ -1309,7 +1309,7 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Communion",
         "title": "Spirit and Grace",
         "composer": "Manalo",
-        "videoId": ""
+        "videoId": "aoKR216fGuo"
       },
       {
         "role": "Recessional",
@@ -1396,7 +1396,7 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Communion",
         "title": "Litany of Saints",
         "composer": "Becker",
-        "videoId": ""
+        "videoId": "DaWRPjNztTs"
       },
       {
         "role": "Recessional",
@@ -1440,7 +1440,7 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Communion",
         "title": "Shepherd Me, O God",
         "composer": "",
-        "videoId": ""
+        "videoId": "jruM_bSvJSg"
       },
       {
         "role": "Recessional",

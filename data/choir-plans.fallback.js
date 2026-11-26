@@ -121,7 +121,7 @@ window.CHOIR_PLANS_FALLBACK = [
       { role: "Entrance", title: "Creator Spirit, by Whose Aid", composer: "Lasst Uns Erfreuen", videoId: "MLsj73tAh7g" },
       { role: "Sequence", title: "Come, O Holy Spirit", composer: "Hymn to Joy", videoId: "3Jqlc69s4EA" },
       { role: "Preparation of Gifts", title: "Holy Spirit, Come Now", composer: "", videoId: "1Tgz9X8l3GM" },
-      { role: "Communion", title: "Many and One", composer: "", videoId: "" },
+      { role: "Communion", title: "Many and One", composer: "", videoId: "vOz0F8wijII" },
       { role: "Recessional", title: "One Spirit, One Church", composer: "", videoId: "iMpa11CUg0Q" }
     ],
     optionalSongs: []
@@ -419,7 +419,7 @@ window.CHOIR_PLANS_FALLBACK = [
     pdfLinks: [],
     songs: [
       { role: "Entrance", title: "Ven al Banquete / Come to the Feast", composer: "Hurd", videoId: "D_6O-RqkMtI" },
-      { role: "Offertory", title: "Shepherd Me, O God", composer: "Haugen", videoId: "" },
+      { role: "Offertory", title: "Shepherd Me, O God", composer: "Haugen", videoId: "jruM_bSvJSg" },
       { role: "Communion", title: "The Supper of the Lord", composer: "Rosania", videoId: "7D2E6QWBINg" },
       { role: "Communion", title: "Taste and See", composer: "Angrisano", videoId: "gcn1-9Fg0WA" },
       { role: "Recessional", title: "We Belong to You", composer: "Thomson", videoId: "" }
@@ -434,7 +434,7 @@ window.CHOIR_PLANS_FALLBACK = [
       { role: "Entrance", title: "Table of Plenty", composer: "", videoId: "okAMb_ra8Uw" },
       { role: "Offertory", title: "Here I Am, Lord", composer: "", videoId: "zBg-yDhM2KY" },
       { role: "Communion", title: "Bread of Angels", composer: "", videoId: "0XMGRUUFr0M" },
-      { role: "Communion", title: "Spirit and Grace", composer: "Manalo", videoId: "" },
+      { role: "Communion", title: "Spirit and Grace", composer: "Manalo", videoId: "aoKR216fGuo" },
       { role: "Recessional", title: "Go Out, Go Out", composer: "", videoId: "bdiEEVIhvPI" }
     ],
     optionalSongs: []
@@ -461,7 +461,7 @@ window.CHOIR_PLANS_FALLBACK = [
       { role: "Entrance", title: "For All the Saints", composer: "", videoId: "" },
       { role: "Offertory", title: "Be Not Afraid", composer: "Bob Dufford", videoId: "2oSiX1WKg4w" },
       { role: "Communion", title: "Worthy Is the Lamb", composer: "Manalo", videoId: "pjA-a04T_6M" },
-      { role: "Communion", title: "Litany of Saints", composer: "Becker", videoId: "" },
+      { role: "Communion", title: "Litany of Saints", composer: "Becker", videoId: "DaWRPjNztTs" },
       { role: "Recessional", title: "Church of God, Elect and Glorious", composer: "Hyfrydol", videoId: "4aJEtVJ494s" }
     ],
     optionalSongs: []
@@ -475,7 +475,7 @@ window.CHOIR_PLANS_FALLBACK = [
       { role: "Entrance", title: "On Eagle’s Wings", composer: "", videoId: "" },
       { role: "Offertory", title: "Christ the Lord", composer: "Hart / Feduccia", videoId: "ODn8t2ikHdw" },
       { role: "Communion", title: "The Lord Is My Light", composer: "Walker", videoId: "ft9gH5IHssE" },
-      { role: "Communion", title: "Shepherd Me, O God", composer: "", videoId: "" },
+      { role: "Communion", title: "Shepherd Me, O God", composer: "", videoId: "jruM_bSvJSg" },
       { role: "Recessional", title: "City of God", composer: "", videoId: "kXZTYV1Pq_M" }
     ],
     optionalSongs: []
