@@ -512,7 +512,7 @@ window.CHOIR_PLANS_FALLBACK = [
     date: "2026-11-26",
     title: "Thanksgiving Day",
     massTime: "",
-    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1ZzifT01xWTFs7YdUEY4Bf1uO7sJ41YTc/view"}],
+    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/17AnY_xOY8cejqjyeLSkpmRFv_WN9EvJj/view?usp=sharing"}],
     songs: [
       { role: "Entrance", title: "Ven al Banquete", composer: "", videoId: "" },
       { role: "Offertory", title: "Spirit and Grace", composer: "", videoId: "" },

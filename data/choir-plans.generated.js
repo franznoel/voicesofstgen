@@ -1541,7 +1541,7 @@ window.CHOIR_PLANS_GENERATED = [
     "pdfLinks": [
       {
         "label": "All PDFs",
-        "url": "https://drive.google.com/file/d/1ZzifT01xWTFs7YdUEY4Bf1uO7sJ41YTc/view"
+        "url": "https://drive.google.com/file/d/17AnY_xOY8cejqjyeLSkpmRFv_WN9EvJj/view?usp=sharing"
       }
     ],
     "songs": [
