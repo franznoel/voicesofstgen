@@ -1549,25 +1549,25 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Entrance",
         "title": "Ven al Banquete",
         "composer": "",
-        "videoId": "D_6O-RqkMtI"
+        "videoId": ""
       },
       {
         "role": "Offertory",
         "title": "Spirit and Grace",
         "composer": "",
-        "videoId": "aoKR216fGuo"
+        "videoId": ""
       },
       {
         "role": "Communion",
         "title": "Al Partir el Pan / Taste and See",
         "composer": "",
-        "videoId": "wxoN3sRYnRc"
+        "videoId": ""
       },
       {
         "role": "Recessional",
         "title": "Somos el Cuerpo de Cristo",
         "composer": "",
-        "videoId": "9HDC1NYwlag"
+        "videoId": ""
       }
     ],
     "optionalSongs": []

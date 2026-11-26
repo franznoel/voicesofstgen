@@ -514,10 +514,10 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/17AnY_xOY8cejqjyeLSkpmRFv_WN9EvJj/view?usp=sharing"}],
     songs: [
-      { role: "Entrance", title: "Ven al Banquete", composer: "", videoId: "D_6O-RqkMtI" },
-      { role: "Offertory", title: "Spirit and Grace", composer: "", videoId: "aoKR216fGuo" },
-      { role: "Communion", title: "Al Partir el Pan / Taste and See", composer: "", videoId: "wxoN3sRYnRc" },
-      { role: "Recessional", title: "Somos el Cuerpo de Cristo", composer: "", videoId: "9HDC1NYwlag" }
+      { role: "Entrance", title: "Ven al Banquete", composer: "", videoId: "" },
+      { role: "Offertory", title: "Spirit and Grace", composer: "", videoId: "" },
+      { role: "Communion", title: "Al Partir el Pan / Taste and See", composer: "", videoId: "" },
+      { role: "Recessional", title: "Somos el Cuerpo de Cristo", composer: "", videoId: "" }
     ],
     optionalSongs: []
   },
