@@ -1555,7 +1555,7 @@ window.CHOIR_PLANS_GENERATED = [
         "role": "Offertory",
         "title": "Spirit and Grace",
         "composer": "",
-        "videoId": ""
+        "videoId": "aoKR216fGuo"
       },
       {
         "role": "Communion",
