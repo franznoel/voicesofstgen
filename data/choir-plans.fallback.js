@@ -161,7 +161,7 @@ window.CHOIR_PLANS_FALLBACK = [
     songs: [
       { role: "Note", title: "10:30 Ugandan Choir", composer: "", videoId: "" },
       { role: "Entrance", title: "Our God Is Here", composer: "", videoId: "WtSnIxnIB3k" },
-      { role: "Offertory", title: "Servant Song", composer: "Donna McGargill", videoId: "nVesi-4A52w" },
+      { role: "Offertory", title: "Servant Song", composer: "Donna Marie McGargill", videoId: "rga6y2_4mbU" },
       { role: "Communion", title: "Ubi Caritas", composer: "Hurd", videoId: "TSk6NDRK44M" },
       { role: "Communion", title: "On Eagle's Wings", composer: "Joncas", videoId: "oXP-FsNUWOc" },
       { role: "Recessional", title: "With One Voice", composer: "Manalo", videoId: "wwXtDuLFHJg" }
@@ -290,8 +290,8 @@ window.CHOIR_PLANS_FALLBACK = [
     songs: [
       { role: "Entrance", title: "Song of Mary", composer: "Dan Schutte · BB 696", videoId: "jMt9t52glws" },
       { role: "Preparation of Gifts", title: "Holy Mary, Revealing Your Son", composer: "Manalo · BB 694", videoId: "stder3qe37A" },
-      { role: "Communion", title: "Hail Mary, Gentle Woman", composer: "", videoId: "" },
-      { role: "Recessional", title: "Hail, Holy Queen", composer: "Traditional · BB 200", videoId: "" }
+      { role: "Communion", title: "Hail Mary, Gentle Woman", composer: "Carey Landry", videoId: "s9GlqPnI34U" },
+      { role: "Recessional", title: "Hail, Holy Queen", composer: "SALVE REGINA COELITUM", videoId: "sA_fnTISgWA" }
     ],
     optionalSongs: []
   },
@@ -405,10 +405,10 @@ window.CHOIR_PLANS_FALLBACK = [
     title: "Twenty-seventh Sunday in Ordinary Time (A)",
     pdfLinks: [],
     songs: [
-      { role: "Entrance", title: "For the Beauty of the Earth", composer: "Dix", videoId: "" },
+      { role: "Entrance", title: "For the Beauty of the Earth", composer: "DIX", videoId: "AOwztjGvY4o" },
       { role: "Offertory", title: "One Bread, One Body", composer: "Foley", videoId: "m_lofSwVdwM" },
       { role: "Communion", title: "Take and Eat", composer: "Joncas", videoId: "XkvOnb2fsvU" },
-      { role: "Communion", title: "Pan de Vida", composer: "Hurd", videoId: "" },
+      { role: "Communion", title: "Pan de Vida", composer: "Bob Hurd", videoId: "YUnFWtFInEo" },
       { role: "Recessional", title: "I Will Choose Christ", composer: "Tom Booth", videoId: "L793clHztwo" }
     ],
     optionalSongs: []
@@ -421,8 +421,8 @@ window.CHOIR_PLANS_FALLBACK = [
       { role: "Entrance", title: "Ven al Banquete / Come to the Feast", composer: "Hurd", videoId: "D_6O-RqkMtI" },
       { role: "Offertory", title: "Shepherd Me, O God", composer: "Haugen", videoId: "jruM_bSvJSg" },
       { role: "Communion", title: "The Supper of the Lord", composer: "Rosania", videoId: "7D2E6QWBINg" },
-      { role: "Communion", title: "Taste and See", composer: "Angrisano", videoId: "gcn1-9Fg0WA" },
-      { role: "Recessional", title: "We Belong to You", composer: "Thomson", videoId: "" }
+      { role: "Communion", title: "Taste and See", composer: "Steve Angrisano", videoId: "d5ONBaCMUbM" },
+      { role: "Recessional", title: "We Belong to You", composer: "Trevor Thomson", videoId: "5n6W1Q-ZeLc" }
     ],
     optionalSongs: []
   },
@@ -446,7 +446,7 @@ window.CHOIR_PLANS_FALLBACK = [
     songs: [
       { role: "Entrance", title: "Our God Is Here", composer: "Muglia", videoId: "WtSnIxnIB3k" },
       { role: "Offertory", title: "Only This I Want", composer: "Schutte", videoId: "bd5rw267OfU" },
-      { role: "Communion", title: "The Eyes and Hands of Christ", composer: "Kendzia", videoId: "" },
+      { role: "Communion", title: "The Eyes and Hands of Christ", composer: "Tom Kendzia", videoId: "DJit7G_vP7c" },
       { role: "Communion", title: "Miracle of Grace", composer: "", videoId: "-tg7539_wOE" },
       { role: "Recessional", title: "City of God", composer: "Schutte", videoId: "kXZTYV1Pq_M" }
     ],
@@ -458,7 +458,7 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/19BdjQ7VqEPKC4iazTSqeOWT_TT7eeGXR/view"}],
     songs: [
-      { role: "Entrance", title: "For All the Saints", composer: "", videoId: "" },
+      { role: "Entrance", title: "For All the Saints", composer: "SINE NOMINE", videoId: "60QoTHt_CN0" },
       { role: "Offertory", title: "Be Not Afraid", composer: "Bob Dufford", videoId: "2oSiX1WKg4w" },
       { role: "Communion", title: "Worthy Is the Lamb", composer: "Manalo", videoId: "pjA-a04T_6M" },
       { role: "Communion", title: "Litany of Saints", composer: "Becker", videoId: "DaWRPjNztTs" },
@@ -472,7 +472,7 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1N7Tx9uA65Dr6dxd3FJ1KNlE4gUKrc9LF/view"}],
     songs: [
-      { role: "Entrance", title: "On Eagle’s Wings", composer: "", videoId: "" },
+      { role: "Entrance", title: "On Eagle’s Wings", composer: "Michael Joncas", videoId: "oXP-FsNUWOc" },
       { role: "Offertory", title: "Christ the Lord", composer: "Hart / Feduccia", videoId: "ODn8t2ikHdw" },
       { role: "Communion", title: "The Lord Is My Light", composer: "Walker", videoId: "ft9gH5IHssE" },
       { role: "Communion", title: "Shepherd Me, O God", composer: "", videoId: "jruM_bSvJSg" },
@@ -502,7 +502,7 @@ window.CHOIR_PLANS_FALLBACK = [
     songs: [
       { role: "Entrance", title: "The King of Kings, Christ Jesus Reigns", composer: "Ich Glaub An Gott", videoId: "1qbZnhQk_PE" },
       { role: "Offertory", title: "At the Name of Jesus", composer: "Walker", videoId: "OqmYlU40YHE" },
-      { role: "Communion", title: "Bread for the World", composer: "Farrell", videoId: "" },
+      { role: "Communion", title: "Bread for the World", composer: "Bernadette Farrell", videoId: "1BeInuYXITI" },
       { role: "Communion", title: "Jesus the Lord", composer: "", videoId: "V7uJ-gWcif0" },
       { role: "Recessional", title: "To Jesus Christ, Our Sovereign King", composer: "Ich Glaub An Gott", videoId: "wol02WZ4AeI" }
     ],
@@ -514,10 +514,11 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/17AnY_xOY8cejqjyeLSkpmRFv_WN9EvJj/view?usp=sharing"}],
     songs: [
-      { role: "Entrance", title: "Ven al Banquete", composer: "", videoId: "" },
+      { role: "Entrance", title: "Ven al Banquete", composer: "Bob Hurd", videoId: "D_6O-RqkMtI" },
       { role: "Offertory", title: "Spirit and Grace", composer: "", videoId: "aoKR216fGuo" },
-      { role: "Communion", title: "Al Partir el Pan / Taste and See", composer: "", videoId: "" },
-      { role: "Recessional", title: "Somos el Cuerpo de Cristo", composer: "", videoId: "" }
+      { role: "Communion", title: "Al Partir el Pan", composer: "Pedro Rubalcava", videoId: "OfyS3Dd_glY" },
+      { role: "Communion", title: "Taste and See", composer: "Steve Angrisano", videoId: "d5ONBaCMUbM" },
+      { role: "Recessional", title: "Somos el Cuerpo de Cristo", composer: "Jaime Cortez", videoId: "9HDC1NYwlag" }
     ],
     optionalSongs: []
   },
@@ -525,12 +526,12 @@ window.CHOIR_PLANS_FALLBACK = [
     date: "2026-11-29",
     title: "First Sunday of Advent",
     massTime: "",
-    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1g71UGKNpRVE1Sw8UELAMqPxxU3Rs2WWh/view"}],
+    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1mldjdSWI28_fe02We24fU7-pSnvGZb9M/view"}],
     songs: [
-      { role: "Entrance", title: "O Come, O Come, Emmanuel", composer: "", videoId: "" },
+      { role: "Entrance", title: "O Come, O Come, Emmanuel", composer: "VENI, VENI, EMMANUEL", videoId: "9O4DPy1-h4Q" },
       { role: "Offertory", title: "Christ the Lord", composer: "Hart / Feduccia", videoId: "ODn8t2ikHdw" },
-      { role: "Communion", title: "Beyond the Moon and Stars", composer: "", videoId: "" },
-      { role: "Recessional", title: "People, Look East", composer: "", videoId: "" }
+      { role: "Communion", title: "Beyond the Moon and Stars", composer: "Dan Schutte", videoId: "pTFsQljlCQ0" },
+      { role: "Recessional", title: "People, Look East", composer: "BESANÇON", videoId: "414-ccWiC44" }
     ],
     optionalSongs: []
   },
@@ -538,11 +539,11 @@ window.CHOIR_PLANS_FALLBACK = [
     date: "2026-12-06",
     title: "Second Sunday of Advent",
     massTime: "",
-    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1n4WdiCm3NqX4Z-Z_lkjq8vvnwOKdEIIj/view"}],
+    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1Dh-p1xD0qvP4petNuVmgASMPgfStQaTy/view"}],
     songs: [
-      { role: "Entrance", title: "Ready the Way", composer: "", videoId: "" },
+      { role: "Entrance", title: "Ready the Way", composer: "Curtis Stephan", videoId: "S5nSjXsBaYQ" },
       { role: "Offertory", title: "Come, Emmanuel", composer: "Trevor Thomson", videoId: "ImoDj_T7UOU" },
-      { role: "Communion", title: "A Voice Cries Out", composer: "", videoId: "" },
+      { role: "Communion", title: "A Voice Cries Out", composer: "Michael Joncas", videoId: "_Xxst0rMZHg" },
       { role: "Recessional", title: "Soon and Very Soon", composer: "", videoId: "7vh10Hx7I9A" }
     ],
     optionalSongs: []
@@ -564,12 +565,12 @@ window.CHOIR_PLANS_FALLBACK = [
     date: "2026-12-13",
     title: "Third Sunday of Advent",
     massTime: "",
-    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1txEW49KZkddXhFKj91fTU0vcnOPBIZ9d/view"}],
+    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1T6F6Gjr-jNyok3qkeYdRkO3CMPyn85sr/view"}],
     songs: [
       { role: "Entrance", title: "Emmanuel", composer: "Angrisano", videoId: "ZFghkY6OwA0" },
-      { role: "Offertory", title: "Christ, Be Our Light", composer: "", videoId: "" },
-      { role: "Communion", title: "God of Mercy", composer: "Manalo", videoId: "" },
-      { role: "Recessional", title: "Ready the Way", composer: "", videoId: "" }
+      { role: "Offertory", title: "Christ, Be Our Light", composer: "Bernadette Farrell", videoId: "qibAAo0JiEQ" },
+      { role: "Communion", title: "God of Mercy", composer: "Ricky Manalo / Bob Hurd", videoId: "r6cSn-vRmUM" },
+      { role: "Recessional", title: "Ready the Way", composer: "Curtis Stephan", videoId: "S5nSjXsBaYQ" }
     ],
     optionalSongs: []
   },
@@ -577,11 +578,11 @@ window.CHOIR_PLANS_FALLBACK = [
     date: "2026-12-20",
     title: "Fourth Sunday of Advent",
     massTime: "",
-    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1bFTD_JvHpIBeMqqVYnNq1_vCTTWk4_wm/view"}],
+    pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1kWXWarT-JqVFPiw5boFqmEy-ezR9YqWE/view"}],
     songs: [
-      { role: "Entrance", title: "Come, Lord Jesus", composer: "Ridge", videoId: "" },
-      { role: "Offertory", title: "Bread of Life (Advent setting)", composer: "Farrell", videoId: "" },
-      { role: "Communion", title: "Bread for the World", composer: "", videoId: "" },
+      { role: "Entrance", title: "Come, Lord Jesus", composer: "M.D. Ridge", videoId: "sgbWcOSTixA" },
+      { role: "Offertory", title: "Bread of Life (Advent setting)", composer: "Bernadette Farrell", videoId: "LiKzFWmirSY" },
+      { role: "Communion", title: "Bread for the World", composer: "Bernadette Farrell", videoId: "1BeInuYXITI" },
       { role: "Recessional", title: "Emmanuel", composer: "Angrisano", videoId: "ZFghkY6OwA0" }
     ],
     optionalSongs: []
@@ -592,10 +593,10 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "5:00 PM",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1C436HVOYgjqIDexB5Ja_Gbh9X4rafWKR/view"}],
     songs: [
-      { role: "Entrance", title: "O Come, All Ye Faithful", composer: "", videoId: "" },
-      { role: "Offertory", title: "Angels We Have Heard on High", composer: "", videoId: "" },
-      { role: "Communion", title: "Silent Night / Night of Silence", composer: "", videoId: "" },
-      { role: "Recessional", title: "Hark! The Herald Angels Sing", composer: "", videoId: "" }
+      { role: "Entrance", title: "O Come, All Ye Faithful", composer: "ADESTE FIDELES", videoId: "bgypeGHcnw8" },
+      { role: "Offertory", title: "Angels We Have Heard on High", composer: "GLORIA", videoId: "UDUj6EZDaB0" },
+      { role: "Communion", title: "Silent Night / Night of Silence", composer: "Franz Xaver Gruber / Daniel Kantor", videoId: "PMVgMmj2Sio" },
+      { role: "Recessional", title: "Hark! The Herald Angels Sing", composer: "MENDELSSOHN", videoId: "JdOkdAT9UOo" }
     ],
     optionalSongs: []
   },
@@ -605,10 +606,10 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "10:00 PM",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1P_svIHCR4rOh86sx2n-mTjVwoHs05bbd/view"}],
     songs: [
-      { role: "Entrance", title: "O Come, All Ye Faithful", composer: "", videoId: "" },
-      { role: "Offertory", title: "Angels We Have Heard on High", composer: "", videoId: "" },
-      { role: "Communion", title: "Silent Night", composer: "", videoId: "" },
-      { role: "Recessional", title: "Hark! The Herald Angels Sing", composer: "", videoId: "" }
+      { role: "Entrance", title: "O Come, All Ye Faithful", composer: "ADESTE FIDELES", videoId: "bgypeGHcnw8" },
+      { role: "Offertory", title: "Angels We Have Heard on High", composer: "GLORIA", videoId: "UDUj6EZDaB0" },
+      { role: "Communion", title: "Silent Night", composer: "STILLE NACHT / Franz Xaver Gruber", videoId: "GHXDvtAt3q8" },
+      { role: "Recessional", title: "Hark! The Herald Angels Sing", composer: "MENDELSSOHN", videoId: "JdOkdAT9UOo" }
     ],
     optionalSongs: []
   },
@@ -618,10 +619,10 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/13xLinN5fxrx4FnjSOo1FWXtAKos--Qv-/view"}],
     songs: [
-      { role: "Entrance", title: "O Come, All Ye Faithful", composer: "", videoId: "" },
-      { role: "Offertory", title: "Angels We Have Heard on High", composer: "", videoId: "" },
-      { role: "Communion", title: "Hark! The Herald Angels Sing", composer: "", videoId: "" },
-      { role: "Recessional", title: "Joy to the World", composer: "", videoId: "" }
+      { role: "Entrance", title: "O Come, All Ye Faithful", composer: "ADESTE FIDELES", videoId: "bgypeGHcnw8" },
+      { role: "Offertory", title: "Angels We Have Heard on High", composer: "GLORIA", videoId: "UDUj6EZDaB0" },
+      { role: "Communion", title: "Hark! The Herald Angels Sing", composer: "MENDELSSOHN", videoId: "JdOkdAT9UOo" },
+      { role: "Recessional", title: "Joy to the World", composer: "ANTIOCH", videoId: "zYCpSQWbiBM" }
     ],
     optionalSongs: []
   },
@@ -631,10 +632,10 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/12s3DXzljhksygm5XJ4rWA_fdE8CwBwNa/view"}],
     songs: [
-      { role: "Entrance", title: "Hark! The Herald Angels Sing", composer: "", videoId: "" },
-      { role: "Offertory", title: "Away in a Manger", composer: "", videoId: "" },
-      { role: "Communion", title: "The First Noel", composer: "", videoId: "" },
-      { role: "Recessional", title: "Joy to the World", composer: "", videoId: "" }
+      { role: "Entrance", title: "Hark! The Herald Angels Sing", composer: "MENDELSSOHN", videoId: "JdOkdAT9UOo" },
+      { role: "Offertory", title: "Away in a Manger", composer: "MUELLER", videoId: "1-p3k3Su0j0" },
+      { role: "Communion", title: "The First Noel", composer: "THE FIRST NOWELL", videoId: "aO0vSpGPBgA" },
+      { role: "Recessional", title: "Joy to the World", composer: "ANTIOCH", videoId: "zYCpSQWbiBM" }
     ],
     optionalSongs: []
   },
@@ -644,10 +645,11 @@ window.CHOIR_PLANS_FALLBACK = [
     massTime: "",
     pdfLinks: [{"label":"All PDFs","url":"https://drive.google.com/file/d/1nG27vaEXhsfbMF6T7mhmd9H86cFnqnWR/view"}],
     songs: [
-      { role: "Entrance", title: "Angels We Have Heard on High", composer: "", videoId: "" },
-      { role: "Offertory", title: "There Is a Longing", composer: "", videoId: "" },
-      { role: "Communion", title: "Silent Night / Away in a Manger", composer: "", videoId: "" },
-      { role: "Recessional", title: "Let There Be Peace on Earth", composer: "", videoId: "" }
+      { role: "Entrance", title: "Angels We Have Heard on High", composer: "GLORIA", videoId: "UDUj6EZDaB0" },
+      { role: "Offertory", title: "There Is a Longing", composer: "Anne Quigley", videoId: "gP9BBz6fRkk" },
+      { role: "Communion", title: "Silent Night", composer: "STILLE NACHT / Franz Xaver Gruber", videoId: "GHXDvtAt3q8" },
+      { role: "Communion", title: "Away in a Manger", composer: "MUELLER", videoId: "1-p3k3Su0j0" },
+      { role: "Recessional", title: "Let There Be Peace on Earth", composer: "Sy Miller / Jill Jackson", videoId: "kSBP3P_T47M" }
     ],
     optionalSongs: []
   }
